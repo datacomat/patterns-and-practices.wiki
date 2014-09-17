@@ -12,3 +12,8 @@
 >
 **Stupid VS2013**
 - [Weird debugging behaviours](/datacomat/patterns-and-practices/wiki/pp_vs2013_debugging)
+
+**Troubleshooting**
+>
+- [LIC Troubleshooting](/datacomat/patterns-and-practices/wiki/LIC-Troubleshooting)
+
