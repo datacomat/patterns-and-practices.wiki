@@ -6,6 +6,6 @@
 - [DRY](/datacomat/patterns-and-practices/wiki/pp_dry)
 
 **Useful links**
-
+>>
 **Stupid VS2013**
 - [Weird debugging behaviours](/datacomat/patterns-and-practices/wiki/pp_vs2013_debugging)
