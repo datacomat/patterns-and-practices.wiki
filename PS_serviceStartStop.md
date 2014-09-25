@@ -29,7 +29,7 @@ $ServiceName = "Fax"
 
 #Start-Service -InputObject $(Get-Service -Computer MAQSOODA -Name FAX)
 
-(Get-Service -ComputerName MAQSOODA -Name "Fax").Start()
+#(Get-Service -ComputerName MAQSOODA -Name "Fax").Start()
 
  $arrService = Get-Service -Name $ServiceName
  if ($arrService.Status -ne "Running")
