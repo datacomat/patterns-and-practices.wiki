@@ -1,6 +1,6 @@
 **The basics**
 >
-- [Induction](/datacomat/patterns-and-practices/wiki/pp_induction)
+- [Induction, how to contribute](/datacomat/patterns-and-practices/wiki/pp_induction)
 
 **Programming principles**
 >
