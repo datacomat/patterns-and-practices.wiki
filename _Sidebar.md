@@ -18,3 +18,6 @@
 >
 - [LIC Troubleshooting](/datacomat/patterns-and-practices/wiki/LIC-Troubleshooting)
 
+**Poweshell gadgets**
+>
+- [LIC Troubleshooting](/datacomat/patterns-and-practices/wiki/PowershellGadgets)
