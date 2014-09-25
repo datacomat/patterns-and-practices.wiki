@@ -1,4 +1,21 @@
-# Example subject area page:
+### Hello world:
+>
+Welcome to the Application Transformation knowledge base.
+<br><br>
+As a group we would like to broaden our development horizons and share coding knowledge, problems and solutions.
+<br><br>
+We would like you to contribute to this WIKI on a daily basis, spend say 20 minutes a day on documenting/sharing a particular problem that you have come across during the day (and may be found solutions for).
+<br><br>
+You can also upload code (not the entire codebase or sensitive code please) to the repository as a first step to seek assistance from your peers, just remember to provide relevant links to your code so others can get at it.
+<br><br>
+Any questions/recommendations please feel free to contact:
+<br>
+<br>
+- [David Yang](mailto:davidy@datacom.co.nz)
+<br>
+- [Pradeep Vattikuti](mailto:pradeepv@datacom.co.nz)
+
+### Example subject area page:
 
 **Subject Area**
 >
