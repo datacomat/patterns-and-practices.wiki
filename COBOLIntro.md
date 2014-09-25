@@ -23,8 +23,8 @@ The washing machine will not do  my dishes.
 <br>
 >
 ```
-       program-id. COBOLFileOut.
 
+       program-id. COBOLFileOut.
        environment division.
        configuration section.
        input-output section.
