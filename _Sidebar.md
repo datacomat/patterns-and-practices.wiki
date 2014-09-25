@@ -20,4 +20,4 @@
 
 **Poweshell gadgets**
 >
-- [LIC Troubleshooting](/datacomat/patterns-and-practices/wiki/PowershellGadgets)
+- [Starting and stopping services remotely](/datacomat/patterns-and-practices/wiki/PS_serviceStartStop)
