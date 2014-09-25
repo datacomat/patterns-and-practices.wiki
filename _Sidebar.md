@@ -1,6 +1,7 @@
 **The basics**
 >
 - [Induction, how to contribute](/datacomat/patterns-and-practices/wiki/pp_induction)
+- [Example WIKI page layout template](/datacomat/patterns-and-practices/wiki/pp_WikiExample)
 
 **Programming principles**
 >
