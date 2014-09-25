@@ -6,7 +6,7 @@
 **Programming principles**
 >
 - [SOLID](/datacomat/patterns-and-practices/wiki/pp_solid)
-- [DRY vs WET](/patterns-and-practices/wiki/DRY-vs-WET)
+- [DRY vs WET](/datacomat/patterns-and-practices/wiki/DRY-vs-WET)
 - [KISS] 
 - [YAGNI] (/datacomat/patterns-and-practices/wiki/YAGNI)
 
