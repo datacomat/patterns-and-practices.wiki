@@ -8,6 +8,7 @@
 - [SOLID](/datacomat/patterns-and-practices/wiki/pp_solid)
 - [DRY - WET](/datacomat/patterns-and-practices/wiki/pp_dry)
 - [KISS]
+- [YAGNI] (/datacomat/patterns-and-practices/wiki/YAGNI)
 
 **Useful links**
 >
@@ -20,4 +21,4 @@
 
 **Poweshell gadgets**
 >
-- [Starting and stopping services remotely](/datacomat/patterns-and-practices/wiki/PS_serviceStartStop)
+- [LIC Troubleshooting](/datacomat/patterns-and-practices/wiki/PowershellGadgets)
