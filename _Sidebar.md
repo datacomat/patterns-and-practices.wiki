@@ -22,3 +22,7 @@
 **Poweshell gadgets**
 >
 - [LIC Troubleshooting](/datacomat/patterns-and-practices/wiki/PowershellGadgets)
+
+**Programming principles for COBOL**
+>
+- [Introduction](/datacomat/patterns-and-practices/wiki/COBOLIntro)
