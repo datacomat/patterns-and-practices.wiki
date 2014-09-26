@@ -7,7 +7,7 @@
 >
 - [SOLID](/datacomat/patterns-and-practices/wiki/pp_solid)
 - [DRY vs WET](/datacomat/patterns-and-practices/wiki/DRY-vs-WET)
-- [KISS] (/datacomat/patterns-and-practices/wiki/pp_Kiss)
+- [KISS] (/datacomat/patterns-and-practices/wiki/KISS)
 - [YAGNI] (/datacomat/patterns-and-practices/wiki/YAGNI)
 
 **Useful links**
