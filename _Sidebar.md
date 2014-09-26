@@ -10,6 +10,13 @@
 - [KISS] (/datacomat/patterns-and-practices/wiki/KISS)
 - [YAGNI] (/datacomat/patterns-and-practices/wiki/YAGNI)
 
+**Programming Techniques - Practices**
+>
+- [TDD/ATDD]
+- [Re-factoring Patterns]
+- [Design Patterns]
+- [Code Smells]
+
 **Useful links**
 >
 **Stupid VS2013**
