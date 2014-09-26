@@ -21,6 +21,7 @@ To start playing with COBOL, you will need a few thing set up:
 <br>
 You will need to be familiar with Linux computing environment to set these up yourself. If you are not, [Ashley Watson](ashleyw:wilsons@datacom.co.nz) and [Wilson Siringoringo](mailto:wilsons@datacom.co.nz) can help, if you ask nicely.
 <br>
+
 **Writing Your First COBOL Program**
 <br>
 Once the environment is correctly set up, you can start writing your COBOL program. To do this, you need to know how a COBOL program is structured.
@@ -43,8 +44,9 @@ The usual "Hello World" program is useful to point out what needed to be done fo
        display "Hello COBOL".
 
        end program HelloCOBOL.
-<br>
 >
+
+<br>
 A COBOL program is organised in blocks, indicated by the keyword <I>division</i>, <i>section</i>, <i>paragraph</i>, and <i>sentence</i>. At the highest level, a program has to have three divisions:
 1. environment division.
 2. data division.
@@ -53,14 +55,31 @@ A COBOL program is organised in blocks, indicated by the keyword <I>division</i>
 In COBOL, there is no explicit markers for the beginning and end of the blocks. Instead, the start of the block is implicitly defined by its declaration. Whereas the end of the block is identified either by the start of another block of the same level, or the end of the code file.
 
 Hence in the sample code, the "environment division" block is actually empty, it consist of a blank line which is terminated by the declaration of the "data division". Whereas the "procedure division", which is where the program logic is defined, is terminated by the last line of the code.
- 
+
 <br>
 <br>
 
-**Solution you found**
+**Compiling and Testing**
 >
+Type in the above code in a COBOL source code file "HelloCOBOL.cob". Compile the program using MicroFocus compiler from within the same directory as the source file.
+
+>
+```
+$ cob64 -x HelloCOBOL.cob
+<br>
+>
+<br>
+The compiler does not generate any messages unless there are errors. If everything works right, the compiler will quietly generate an executable "HelloCOBOL" (without extension). Execute the program as you would a Linux command-line application.
+<br>
+>
+```
+$ ./HelloCOBOL
+<br>
+Hello COBOL
+>
+<br>
 
 **Developers involved**
->
+
 - [Wilson Siringoringo](mailto:wilsons@datacom.co.nz)
 <hr>
