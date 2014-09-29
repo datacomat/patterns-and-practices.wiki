@@ -25,6 +25,7 @@
 **Troubleshooting**
 >
 - [LIC Troubleshooting](/datacomat/patterns-and-practices/wiki/LIC-Troubleshooting)
+- [LIC WebAPI DateTimeOffsets](/datacomat/patterns-and-practices/wiki/LIC-WebAPIDateTimeOffsets)
 
 **Poweshell gadgets**
 >
