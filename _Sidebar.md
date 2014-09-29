@@ -34,3 +34,8 @@
 **Programming principles for COBOL**
 >
 - [Introduction](/datacomat/patterns-and-practices/wiki/COBOLIntro)
+
+**Programming Principles for Delphi**
+Not Your Grand-daddy's Pascal
+>
+- [Gotcha's with ARC (Automatic Reference Counting)](/datacomat/patterns-and-practices/wiki/DelphiARCGotchas)
