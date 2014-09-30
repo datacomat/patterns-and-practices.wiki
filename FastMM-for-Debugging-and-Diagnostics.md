@@ -2,7 +2,7 @@
 
 Download the latest release of FastMM from the [sourceforge repository](http://sourceforge.net/projects/fastmm/).
 
-Extract the downloaded zip to a suitable location and add the resulting folder containing the source files (_FastMM4.pas _etc) to your Delphi IDE _Library Path _(in _Environment Options_)
+Extract the downloaded zip to a suitable location and add the resulting folder containing the source files (_FastMM4.pas_ etc) to your Delphi IDE _Library Path_ (in _Environment Options_)
 
 
 ### Using the FastMM Memory Manager
@@ -20,15 +20,17 @@ To have memory leaks and other errors memory related errors reported to a file (
 1. Add a “Conditional Define” to the project options:  FullDebugMode
 
 2. To improve the quality of the leak report, ensure the following:
-  a. Compiler options:
 
-     i.   Stack frames                                      ON
-     ii.  Optimization                                      OFF
-     iii. Debug Info                                         ON
-     iv.  Compile with debug DCU’s          ON
+     Compiler Options          | Setting
+     --------------------------|---------
+     Stack frames              |    ON
+     Optimization              |    OFF
+     Debug Info                |    ON
+     Compile with debug DCU’s  |    ON
 
-  b. Linker options:
-     i. Include TD32 info                             ON
+     Linker Options            | Setting
+     --------------------------|---------
+     Include TD32 info         |    ON
 
 
 ### Support DLL Required
