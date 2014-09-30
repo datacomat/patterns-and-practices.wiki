@@ -31,6 +31,10 @@
 >
 - [Starting and stopping services](/datacomat/patterns-and-practices/wiki/PS_serviceStartStop)
 
+**Programming Practices for Delphi**
+>
+- [FastMM for Debugging and Diagnostics](/datacomat/patterns-and-practices/wiki/FastMM for Debugging and Diagnostics)
+
 **Programming principles for COBOL**
 >
 - [Introduction](/datacomat/patterns-and-practices/wiki/COBOLIntro)
