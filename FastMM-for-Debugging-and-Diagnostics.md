@@ -1,10 +1,8 @@
-### # “Installing” FastMM
+### “Installing” FastMM
 
-Download the latest release of FastMM from the sourceforge repository:
+Download the latest release of FastMM from the [sourceforge repository](http://sourceforge.net/projects/fastmm/).
 
-    http://sourceforge.net/projects/fastmm/
-
-Extract the zip to a suitable location and add the resulting folder containing the source files (FastMM4.pas etc) to your Delphi IDE _Library Path _(in _Environment Options_)
+Extract the downloaded zip to a suitable location and add the resulting folder containing the source files (_FastMM4.pas _etc) to your Delphi IDE _Library Path _(in _Environment Options_)
 
 
 ### Using the FastMM Memory Manager
