@@ -15,27 +15,29 @@ By default when running under the IDE FastMM will always report memory leaks upo
 
 ### Compiler Settings for Field Diagnostics
 
-To have memory leaks and other errors memory related errors reported to a file (e.g. for capturing leak reports in the field), the application must be compiled with settings specifically to enable this:
+To have memory leaks and other memory related errors reported to a file (e.g. for capturing leak reports in the field), the application must be compiled with settings specifically to enable this:
 
 1. Add a “Conditional Define” to the project options:  FullDebugMode
 
 2. To improve the quality of the leak report, ensure the following:
 
      Compiler Options          | Setting
-     --------------------------|---------
+     :-------------------------|:-------:
      Stack frames              |    ON
      Optimization              |    OFF
      Debug Info                |    ON
      Compile with debug DCU’s  |    ON
 
      Linker Options            | Setting
-     --------------------------|---------
+     :-------------------------|:-------:
      Include TD32 info         |    ON
 
 
 ### Support DLL Required
 
-When running the application compiled with FullDebugMode enabled, a DLL must be available to the application at runtime.  The simplest way to achieve this is to ensure that a copy of the DLL is present in the same folder as the application EXE.  The DLL is called FastMM_FullDebugMode.dll and is to be found in a sub-folder of the FastMM source:
+When running the application compiled with **FullDebugMode** enabled, a support DLL **must** be available to the application at runtime.  The simplest way to achieve this is to ensure that a copy of the required DLL is present in the same folder as the application EXE.
+
+The DLL is called **FastMM_FullDebugMode.dll** and is to be found in a sub-folder of the FastMM source:
 
     C:\dev\vendor\fastmm\FullDebugMode DLL\Precompiled
 
