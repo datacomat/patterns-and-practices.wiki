@@ -1,5 +1,4 @@
-
-# “Installing” FastMM
+### # “Installing” FastMM
 
 Download the latest release of FastMM from the sourceforge repository:
 
@@ -8,7 +7,7 @@ Download the latest release of FastMM from the sourceforge repository:
 Extract the zip to a suitable location and add the resulting folder containing the source files (FastMM4.pas etc) to your Delphi IDE _Library Path _(in _Environment Options_)
 
 
-# Using the FastMM Memory Manager
+### Using the FastMM Memory Manager
 
 To incorporate FastMM4 in a Delphi application simply add **FastMM4** as the first unit in the uses list of the project source (dpr).
 
@@ -16,46 +15,44 @@ By default when running under the IDE FastMM will always report memory leaks upo
 
 
 
-# Compiler Settings for Field Diagnostics
+### Compiler Settings for Field Diagnostics
 
 To have memory leaks and other errors memory related errors reported to a file (e.g. for capturing leak reports in the field), the application must be compiled with settings specifically to enable this:
 
-1)	Add a “Conditional Define” to the project options:  FullDebugMode
+1. Add a “Conditional Define” to the project options:  FullDebugMode
 
-2)	To improve the quality of the leak report, ensure the following:
+2. To improve the quality of the leak report, ensure the following:
+  a. Compiler options:
 
-a.	 Compiler options:
+     i.   Stack frames                                      ON
+     ii.  Optimization                                      OFF
+     iii. Debug Info                                         ON
+     iv.  Compile with debug DCU’s          ON
 
-i.	Stack frames                                      ON
-ii.	Optimization                                      OFF
-iii.	Debug Info                                         ON
-iv.	Compile with debug DCU’s          ON
-
-b.	Linker options:
-
-i.	Include TD32 info                             ON
+  b. Linker options:
+     i. Include TD32 info                             ON
 
 
-# Support DLL Required
+### Support DLL Required
 
 When running the application compiled with FullDebugMode enabled, a DLL must be available to the application at runtime.  The simplest way to achieve this is to ensure that a copy of the DLL is present in the same folder as the application EXE.  The DLL is called FastMM_FullDebugMode.dll and is to be found in a sub-folder of the FastMM source:
 
-o	C:\dev\vendor\fastmm\FullDebugMode DLL\Precompiled
+    C:\dev\vendor\fastmm\FullDebugMode DLL\Precompiled
 
-In the above path, c:\dev\vendor\fastmm is the “root” folder of fastmm library source folder.
+In the above path, **c:\dev\vendor\fastmm** is the “root” folder of FastMM library source folder.
 
-This DLL is also required to be on the path when running such an EXE under the debugger, so it is a good idea to always add the FastMM_FullDebugMode.DLL to the BIN folder of your Delphi IDE(s).
+This DLL is also required to be on the path when running such an EXE under the debugger, so it is a good idea to always add the **FastMM_FullDebugMode.DLL** to the BIN folder of your Delphi IDE(s).
 
-In the Delphi IDE bin folder you will also find a file called BorlndMM.DLL library.  This is the memory manager used by the Delphi IDE itself.  FastMM comes with a replacement version of this DLL also, which can provide performance improvements to the IDE, if you wish (this is entirely optional).
+In the Delphi IDE bin folder you will also find a file called **BorlndMM.DLL**.  This is the memory manager used by the Delphi IDE itself.  FastMM comes with a replacement version of this DLL also, which can provide performance improvements to the IDE, if you wish (_this is entirely optional_).
 
 
 
-# Create and Write Permissions in Application Runtime Folder
+### Create and Write Permissions in Application Runtime Folder
 
 Note that an application EXE compiled with **FullDebugMode** requires that the user has create and write permissions in the folder containing the EXE file since this is where FastMM will attempt to create the memory leak/error report.
 
 
-# Building for Release
+### Building for Release
 
 When building an application for release, the **FullDebugMode** conditional define should be removed and compiler settings configured for optimal performance.  As always when changing compiler settings, a FULL BUILD is then required rather than a simple compile, otherwise the Delphi compiler may not recompile any units since the unit source itself has not been modified.
 
