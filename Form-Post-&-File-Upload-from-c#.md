@@ -45,3 +45,7 @@ _//Submitting the form to return the results_
 `_client.Timeout = TimeSpan.FromSeconds(300);`
 
 `HttpResponseMessage httpResponse = _client.SendAsync(httpRequest).Result;`
+
+
+More detailed:
+https://github.com/lic-nz/ITOPS-HerdTesting/blob/master/LIC.ITOperations.HerdTesting.Processors%2FEziLinkEmulator%2FEziLinkEmulator.cs
