@@ -10,7 +10,7 @@ The solution was to submit code to generate the file stream and submit the front
 
 `var _client=new HttpClient();`
 
-`var _endpoint = "http://www.livestock.org.nz/devl/P16993/P16993_action.cfm"`
+`var _endpoint = "http://www.somewebsite.com/SomePage.aspx"`
 
 `var multiPartContent = new MultipartFormDataContent();`
 
