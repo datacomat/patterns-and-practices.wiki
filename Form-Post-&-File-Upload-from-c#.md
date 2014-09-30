@@ -12,7 +12,7 @@ Below is the sample code that does that:
 
 `var multiPartContent = new MultipartFormDataContent();`
 
-//Populating form text fields values
+_//Populating form text fields values_
 
 `multiPartContent.Add(new StringContent(eziLinkUpload.HerdTest.Visit.FarmOwnerParticipantCode), "\"ptpt_cd\"");`
 
@@ -20,7 +20,7 @@ Below is the sample code that does that:
 
 `multiPartContent.Add(new StringContent("P15606"), "\"act_cd\"");`
 
-//Populate the contents of the files as stream Content
+_//Populate the contents of the files as stream Content_
 
 `var streamContent = new StreamContent(new MemoryStream(Encoding.ASCII.GetBytes(ToRequiredFormat(eziLinkUpload.HerdTest))));`
 
@@ -28,7 +28,7 @@ Below is the sample code that does that:
 
 `streamContent.Headers.ContentType = MediaTypeHeaderValue.Parse("application/octet-stream");`
 
-//Initilizing the httpRequestMessage object
+_//Initilizing the httpRequestMessage object_
 
 `var httpRequest = new HttpRequestMessage();`
 
@@ -38,7 +38,7 @@ Below is the sample code that does that:
 
 `httpRequest.Content = multiPartContent;`
 
-//Submitting the form to return the results
+_//Submitting the form to return the results_
 
 `_client.Timeout = TimeSpan.FromSeconds(300);`
 
