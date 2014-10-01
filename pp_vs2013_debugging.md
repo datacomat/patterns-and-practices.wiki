@@ -1,10 +1,18 @@
-## MVC debug hangs while loading symbols
+**MVC debugging hangs**
+>
+<br>
+When debugging Datacom Customer Connect project, VS 2013  periodically crashed.
+Found the cause to be VS2013 loading debug symbols from an unknown source.
 
-|
+**Solutions**
 >
->
-[What i searched for on google](https://www.google.co.nz/?gfe_rd=cr&ei=-usOVKqwJtPF9AXQqIHoDw&gws_rd=ssl#q=vs+2013+mvc+hang+loading+symbols)
+- Solution 1
 <br>
-What's useful:
 <br>
-[Loading symbols slowing it down](http://stackoverflow.com/questions/12567984/visual-studio-debugging-loading-very-slow)
+- Go to tools/options.
+<br>
+- search for symbols in the top left hand corner.
+<br>
+- Make sure it's not loading .pdb files from a non existent location, if project loading is still particularly slow you can opt to cache symbol files in a nominated directory.
+<br>
+<br>
