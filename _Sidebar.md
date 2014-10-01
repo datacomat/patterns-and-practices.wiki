@@ -27,6 +27,8 @@
 - [LIC Troubleshooting](/datacomat/patterns-and-practices/wiki/LIC-Troubleshooting)
 - [LIC WebAPI DateTimeOffsets](/datacomat/patterns-and-practices/wiki/LIC-WebAPIDateTimeOffsets)
 - [LIC WebAPI accepting JSON vs XML](/datacomat/patterns-and-practices/wiki/WebAPI)
+- [LIC WebAPI file upload and download](/datacomat/patterns-and-practices/wiki/Form-Post-&-File-Upload-from-c%23)
+
 
 **Poweshell gadgets**
 >
