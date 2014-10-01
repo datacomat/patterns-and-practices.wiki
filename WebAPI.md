@@ -15,7 +15,8 @@ Web API provides media-type formatters for both JSON and XML. The framework inse
 http://www.asp.net/web-api/overview/advanced/configuring-aspnet-web-api
 <br>
 >
-		protected void Application_Start()
+```
+protected void Application_Start()
         {
             GlobalConfiguration.Configure(config =>
             {
@@ -25,5 +26,9 @@ http://www.asp.net/web-api/overview/advanced/configuring-aspnet-web-api
                     routeTemplate: "api/{controller}/{id}",
                     defaults: new { id = RouteParameter.Optional }
                 );
+
+            var json = GlobalConfiguration.Configuration.Formatters.JsonFormatter;
+            json.UseDataContractJsonSerializer = true;
+
             });
         }
