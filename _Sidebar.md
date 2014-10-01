@@ -40,4 +40,4 @@
 
 **Programming principles for COBOL**
 >
-- [Introduction](/datacomat/patterns-and-practices/wiki/COBOLIntro)
+- [Compile COBOL on Datacom Linux Server](/datacomat/patterns-and-practices/wiki/Compiling-COBOL-on-DATACOM-Linux-Server)
