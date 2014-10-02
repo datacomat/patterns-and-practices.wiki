@@ -44,4 +44,4 @@
 
 **Development virtual machine setup**
 >
-- [Setup instructions](/datacomat/patterns-and-practices/wiki/VMSetup)
+- [Setup instructions](/datacomat/patterns-and-practices/blob/master/VM/VMSetup_WIN81Host_WIN2K12VM.docx)
