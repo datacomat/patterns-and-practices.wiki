@@ -1,5 +1,3 @@
-### Example subject area page:
-
 **Subject Area**
 >
 <br>
