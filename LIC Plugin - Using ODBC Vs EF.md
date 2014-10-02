@@ -1,4 +1,4 @@
-**LIC plugins with ODBC / EF**
+**LIC plugins - using ODBC Vs EF**
 
 <br>
 **The issue**
@@ -23,7 +23,7 @@ A better solution will be to make sure all the plugins that service use are upda
 When updating the plugins make sure to create another version of the plugin so that existing services that already use ODBC still work. The new version will use EF and when a service is ready to use EF all they need to do is update the plugin contract package to use the latest version.
 <br>
 <br>
-- New Plugins?
+- Design decision for new plugins
 <br>
 Whenever a new plugin is created just use EF. You do not need to worry about providing an ODBC version of your plugin.
 
