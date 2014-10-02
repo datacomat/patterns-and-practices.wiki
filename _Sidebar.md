@@ -41,3 +41,7 @@
 **Programming principles for COBOL**
 >
 - [Compile COBOL on Datacom Linux Server](/datacomat/patterns-and-practices/wiki/Compiling-COBOL-on-DATACOM-Linux-Server)
+
+**Development virtual machine setup**
+>
+- [Setup instructions](/datacomat/patterns-and-practices/wiki/VMSetup)
