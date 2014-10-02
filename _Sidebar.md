@@ -22,13 +22,16 @@
 **Stupid VS2013**
 - [Weird debugging behaviours](/datacomat/patterns-and-practices/wiki/pp_vs2013_debugging)
 
-**Troubleshooting**
+**LIC Troubleshooting**
 >
 - [LIC Troubleshooting](/datacomat/patterns-and-practices/wiki/LIC-Troubleshooting)
 - [LIC WebAPI DateTimeOffsets](/datacomat/patterns-and-practices/wiki/LIC-WebAPIDateTimeOffsets)
 - [LIC WebAPI accepting JSON vs XML](/datacomat/patterns-and-practices/wiki/WebAPI)
 - [LIC WebAPI file upload and download](/datacomat/patterns-and-practices/wiki/Form-Post-&-File-Upload-from-c%23)
 
+**LIC Design decisions**
+>
+- [Plugin for ODBC and EF ](/datacomat/patterns-and-practices/wiki/LIC-Plugin_ODBC_EF)
 
 **Poweshell gadgets**
 >
