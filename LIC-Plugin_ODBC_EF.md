@@ -1,69 +1,33 @@
 **LIC plugins with ODBC / EF**
->
-<br>
-**links://**
-<br>
-<br>
-http://XYZ1
-<br>
-http://XYZ2
-<br>
-<br>
-Subject area description
-```
-some code blah blah 
-{
-var abc = "ss";
-}
-
 
 <br>
-**Problem you faced**
+**The issue**
 >
 <br>
-The washing machine will not do  my dishes.
+Services that run any ODBC transactions seem to have issues when running a mix of plugins, some of which use OBDC and others that use Entity Framework.
 <br>
-![](http://canerdiannation.com/wordpress/wp-content/uploads/2013/11/transformers-Nemesis-Prime.jpg)
-<br>
->
-		protected void Wash_Start()
-        {
-            GlobalConfiguration.Configure(config =>
-            {
-                config.TryWashingDishes();
-                config.ComputerSaysNo();
-                );
-            });
-        }
-
->
-<br>
-Some further deliberation of your problem
+You cannot have a service that runs transactions with both OBDC and Entitiy Framewrok along side each other.
 <br>
 
 **Solution you found**
 >
 - Solution 1
 <br>
+A temporary measure is to run the service as a 32bit service. But this means more memory consumption.
 <br>
-Wash by hand
-<br>
->
-		protected void Wash_Start()
-        {
-            GlobalConfiguration.Configure(config =>
-            {
-                config.TryWashingDishes();
-                config.ComputerSaysNo();
-                );
-            });
-        }
->
 <br>
 - Solution 2
 <br>
+A better solution will be to make sure all the plugins that service use are updated to use EF and then update the service to use EF and the new plugin versions too.
+<br>
+When updating the plugins make sure to create another version of the plugin so that existing services that already use ODBC still work. The new version will use EF and when a service is ready to use EF all they need to do is update the plugin contract package to use the latest version.   
+<br>
+<br>
+- New Plugins?
+<br>
+Whenever a new plugin is created just use EF. You do not need to worry about providing an ODBC version of your plugin.
 
 **Developers involved**
 >
-- [AliA](mailto:alia@datacom.co.nz)
+- [Ali Akil](mailto:alia@datacom.co.nz)
 <hr>
