@@ -31,7 +31,7 @@
 
 **LIC Design decisions**
 >
-- [Plugin for ODBC and EF ](/datacomat/patterns-and-practices/wiki/LIC-Plugin_ODBC_EF)
+- [Plugin for ODBC and EF ](/datacomat/patterns-and-practices/wiki/LIC-Plugin-Using-ODBC-Vs-EF)
 
 **Poweshell gadgets**
 >
