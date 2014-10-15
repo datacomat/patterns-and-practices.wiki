@@ -11,6 +11,8 @@ When you have added the repository to your Visual Studio environment, Team Explo
 
 For Git use outside of Visual Studio you may need to install Git itself.
 
+#### Potentially Useful Git Links
+
  * [Git](http://git-scm.com/)
  * [TortoiseGit](https://code.google.com/p/tortoisegit/)
 
