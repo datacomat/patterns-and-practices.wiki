@@ -37,9 +37,9 @@
 >
 - [Starting and stopping services](/datacomat/patterns-and-practices/wiki/PS_serviceStartStop)
 
-**AM Tools Development**
+**Internal Tools Development**
 >
-- [TFS Repository](/datacomat/patterns-and-practices/wiki/AM Tools.TFS)
+- [TFS Repository](/datacomat/patterns-and-practices/wiki/Internal Tools TFS Repository)
 
 **Programming Practices for Delphi**
 >
