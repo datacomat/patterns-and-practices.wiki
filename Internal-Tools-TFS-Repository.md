@@ -5,7 +5,7 @@ A TFS repository has been set up for the development of frameworks, tools and ut
 
 To connect to this repository from within Visual Studio, open the Team Explorer and add the `http://dnztfds2013/tfs/sandiakl` server if not already connected.
 
-You should then be able to add the **Datacom - AM Internal Development** of Tools repository.  You may need to be added to repository group membership(s) in order to obtain the required access.  If you think this may be the case, speak to [Jolyon](mailto:jolyond@datacom.co.nz), [Sean](mailto:seanfl@datacom.co.nz), [Richard](mailto:richardm@datacom.co.nz).
+You should then be able to add the **Datacom - AM Internal Development** of Tools repository.  You may need to be added to repository group membership(s) in order to obtain the required access.  If you think this may be the case, speak to [Jolyon](mailto:jolyond@datacom.co.nz), [Sean](mailto:seanfl@datacom.co.nz) or [Richard](mailto:richardm@datacom.co.nz).
 
 
 ## Repository Contents and Organisation
