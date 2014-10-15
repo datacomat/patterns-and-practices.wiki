@@ -1,5 +1,6 @@
 A TFS repository has been set up for the development of frameworks, tools and utilities.  This repository has been configured to use Git for the underlying source storage.
 
+***
 
 ### Connecting to the Repository (Visual Studio)
 
@@ -16,8 +17,9 @@ For Git use outside of Visual Studio you may need to install Git itself.
  * [Git](http://git-scm.com/)
  * [TortoiseGit](https://code.google.com/p/tortoisegit/)
 
+***
 
-### Repository Contents and Organisation
+### Repository Content and Organisation
 
 In these early days of the establishment the organisation of the repository is expected to be relatively fluid as our needs evolve.
 
