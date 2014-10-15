@@ -33,9 +33,13 @@
 >
 - [Plugin for ODBC and EF ](/datacomat/patterns-and-practices/wiki/LIC-Plugin-Using-ODBC-Vs-EF)
 
-**Poweshell gadgets**
+**Powershell gadgets**
 >
 - [Starting and stopping services](/datacomat/patterns-and-practices/wiki/PS_serviceStartStop)
+
+**AM Tools Development**
+>
+- [TFS Repository](/datacomat/patterns-and-practices/wiki/AM Tools.TFS)
 
 **Programming Practices for Delphi**
 >
