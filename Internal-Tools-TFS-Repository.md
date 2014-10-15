@@ -1,7 +1,7 @@
 A TFS repository has been set up for the development of frameworks, tools and utilities.  This repository has been configured to use Git for the underlying source storage.
 
 
-## Connecting to the Repository (Visual Studio)
+### Connecting to the Repository (Visual Studio)
 
 To connect to this repository from within Visual Studio, open the Team Explorer and add the `http://dnztfds2013/tfs/sandiakl` server if not already connected.
 
@@ -17,7 +17,7 @@ For Git use outside of Visual Studio you may need to install Git itself.
  * [TortoiseGit](https://code.google.com/p/tortoisegit/)
 
 
-## Repository Contents and Organisation
+### Repository Contents and Organisation
 
 In these early days of the establishment the organisation of the repository is expected to be relatively fluid as our needs evolve.
 
@@ -27,13 +27,13 @@ Currently the repository is organised into two main areas:
 *   Test Harnesses
 
 
-### Frameworks
+#### Frameworks
 
 The **Frameworks** area contains solutions and source for frameworks and other libraries developed by us for use in applications, utilities and other frameworks.
 
 Typically a framework will be developed as a [Portable Class Library](http://msdn.microsoft.com/en-us/library/gg597391(v=vs.110).aspx) in an effort to ensure that framework libraries are suitable for use in as wide a range of application and other project types as possible, for example on mobile devices in addition to desktop applications.
 
 
-### Test Harnesses
+#### Test Harnesses
 
 This area is a "scratch" development area for applications that exercise frameworks under development.
