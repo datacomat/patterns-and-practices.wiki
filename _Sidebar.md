@@ -36,6 +36,7 @@
 **Powershell gadgets**
 >
 - [Starting and stopping services](/datacomat/patterns-and-practices/wiki/PS_serviceStartStop)
+- [Deleting & clearing MSMQ messages](/datacomat/patterns-and-practices/wiki/Deleting-&-Clearing-MSMQ)
 
 **Internal Tools Development**
 >
