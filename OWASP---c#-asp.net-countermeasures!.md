@@ -9,5 +9,10 @@ if (!Uri.IsWellFormedUriString(newUrl, UriKind.Absolute))
   litLeavingTag.Text = "An invalid URL has been specified.";
   return;
 }
+```
+Request validation is the .NET framework’s native defence against XSS.
 
-<br/>
+Don't do this!!!!
+```
+<pages validateRequest="false" />
+```
