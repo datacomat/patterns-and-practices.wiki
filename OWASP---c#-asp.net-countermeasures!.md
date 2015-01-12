@@ -14,5 +14,9 @@ Request validation is the .NET framework’s native defence against XSS.
 
 Don't do this!!!!
 ```
+@web.config, need to regress to 2.0 from 4.0 to be able to turn off
+<httpRuntime requestValidationMode="2.0" />
+
+@page aspx
 <pages validateRequest="false" />
 ```
