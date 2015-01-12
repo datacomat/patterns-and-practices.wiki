@@ -20,3 +20,13 @@ Don't do this!!!!
 @page aspx
 <pages validateRequest="false" />
 ```
+Use HTML output encoding
+<br/>
+```
+lblSpanLabel.text = Server.HtmlEncode(txtNotTrustedInput.Text);
+e.g.
+Thank you Troy &lt;i&gt;Hunt&lt;/i&gt;  vs   Thank you Troy <I>Hunt</>
+```
+
+
+
