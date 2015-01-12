@@ -26,7 +26,13 @@ Use HTML output encoding
 lblSpanLabel.text = Server.HtmlEncode(txtNotTrustedInput.Text);
 e.g.
 Thank you Troy &lt;i&gt;Hunt&lt;/i&gt;  vs   Thank you Troy <I>Hunt</>
+
+but this wont work well with:
+
+var alertScript = "<script>alert('" + "Thank you " + Server.HtmlEncode(txtName.Text) + "');</script>";
+ClientScript.RegisterClientScriptBlock(GetType(), "ThankYou", alertScript);
 ```
+Solve by using AntiXSSLibrary (add to project references)
 
 
 
