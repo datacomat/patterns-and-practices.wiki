@@ -7,9 +7,13 @@ System.Web.Optimization
 depends on it, so PMC time:
 <br/>
 ```
+install-Package Microsoft.AspNet.Mvc -version 4.0.30506
 install-Package WebGrease
 Install-Package RazorGenerator.Templating
 ```
+
 503 dns error:
 edit proxy add api.courierpost.sys to bypass
 change host file add api.courierpost.sys
+
+
