@@ -6,9 +6,11 @@
   </head>
   <body ng-app="appTest"
   
-  ng-init="countries=[{locale:'en-US',name:'United States'},
-                {locale:'en-GB',name:'United Kingdom'},
-                {locale:'en-FR',name:'France'}]"
+  ng-init="quantity=6;
+  countries=[
+    {locale:'en-US',name:'United States'},
+    {locale:'en-GB',name:'United Kingdom'},
+    {locale:'en-FR',name:'France'}]"
   >
     
     <div>
@@ -19,11 +21,15 @@
       <p>Hello <span ng-bind="nameModel"></span>!</p>
     </div> 
     <div ng-controller="appController" >
-        <h2>subject.title.name {{subject.title.name}} to the world of Tutorialspoint!</h2>
-        <h2>first country {{countries[0].name}} to the world of Tutorialspoint!</h2>
-        <h2>list of countries</h2>
+        <h2>subject.title.name {{subject.title.name}} </h2>
+        <h2>subject.fullTitle {{subject.fullTitle()}} </h2>
+        <h2>quantity in currency {{quantity | currency}} </h2>
+        <h2>first country {{countries[0].name | uppercase}} </h2>
+        
+        Enter country filter: <input type="text" ng-model="counterFilter">
+        <h2>list of countries with filter</h2>
         <ol>
-            <li ng-repeat="country in countries">
+            <li ng-repeat="country in countries | filter: counterFilter | orderBy: name">
                 {{country.name + '=>' + country.locale}}
             </li>
         </ol>
@@ -34,6 +40,10 @@
          .controller("appController", function($scope) {
             $scope.subject = {};
             $scope.subject.title = { name: 'unicorns' };
+            $scope.subject.fullTitle = function()
+            {
+                return "full title" ;
+            }
          });
       </script>
   </body>
