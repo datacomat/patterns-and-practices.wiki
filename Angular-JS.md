@@ -21,11 +21,11 @@
       <p>Hello <span ng-bind="nameModel"></span>!</p>
     </div> 
     <div ng-controller="appController" >
-        <h2>subject.title.name {{subject.title.name}} </h2>
-        <h2>subject.fullTitle {{subject.fullTitle()}} </h2>
-        <h2>quantity in currency {{quantity | currency}} </h2>
-        <h2>first country {{countries[0].name | uppercase}} </h2>
-        
+        <br><h2>subject.title.name {{subject.title.name}} </h2>
+        <br><h2>subject.fullTitle {{subject.fullTitle()}} </h2>
+        <br><h2>quantity in currency {{quantity | currency}} </h2>
+        <br><h2>first country {{countries[0].name | uppercase}} </h2>
+        <br>
         Enter country filter: <input type="text" ng-model="counterFilter">
         <h2>list of countries with filter</h2>
         <ol>
@@ -33,7 +33,18 @@
                 {{country.name + '=>' + country.locale}}
             </li>
         </ol>
-          
+        <br>
+        <h2>table of countries</h2>  
+        <table>
+            <tr>
+                <th>name</th>
+                <th>locale</th>
+            </tr>
+            <tr ng-repeat="country in countries | filter: counterFilter | orderBy: name">
+                <td>{{country.name}}</td>
+                <td>{{country.locale}}</td>
+            </tr>
+        </table>
       </div>
      <script>
          angular.module("appTest", [])
